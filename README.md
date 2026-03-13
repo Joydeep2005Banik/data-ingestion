@@ -44,10 +44,6 @@ pip install -r requirements.txt
 python ingestion_pipeline.py
 ```
 
-4. View topics and messages in Kafdrop:
-
-`http://localhost:9000`
-
 ## Environment Variables
 
 - `KAFKA_BOOTSTRAP_SERVERS` (default: `localhost:9092`)
